@@ -15,6 +15,7 @@ TL;DR: BACKUP YOUR SAVE FILE, use a hex editor software of your choice to change
 - **Floating IPS, also known as Flips** - for applying the patch. You can get that here: https://www.romhacking.net/utilities/1040/. Mac users can use this: https://media.smwcentral.net/Alcaro/bps/.
 - **A hex editor** - to modify your existing save file (if you have one). For example, HxD: https://mh-nexus.de/en/hxd/. Mac users can use this: http://hexfiend.com/.
 - **7-zip** - to unzip zip files: https://7-zip.org/.
+- **Pokemon Shuffle Save Editor** - may be required to fix changes that may occur on existing save files during the installation process.
 
 ---
 
@@ -24,6 +25,7 @@ TL;DR: BACKUP YOUR SAVE FILE, use a hex editor software of your choice to change
 
 Note: This is for people who have played Shuffle before. **If you have NOT played Shuffle before, skip to step 1b.**
 
+- Open up Shuffle and take note of your current total of jewels, coins and Mega Speedups used on Shiny Mega Charizard Y and Shiny Mega Mewtwo Y before starting, this process may cause those to change, so in order to restore proper game progress later, you'll need to know what you had!
 - Open up Checkpoint, then use the D-pad to navigate to Shuffle on the top screen (if you don't see Shuffle, hold B for a couple seconds to make Checkpoint refresh the list). Press A to select it, which will then move control to the bottom screen.
 - Navigate to "new" and select "Backup" to create a backup of your current save file. Name it something you'll remember, like "premod-save".
 - After the save is backed up, press B a couple times to go back to the top-screen navigation. Press X to switch to extra data selection (the word "extdata" on the top screen should become red).
@@ -107,6 +109,7 @@ Note: If you didn't backup a save file earlier, skip to step 5.
 - Using the image below, make sure all the cells in red boxes (0x46, 0x47, 0x61...0x67) are set to zeroes, and the one cell in a blue box (0x6B) is set to 40.
 <img width="493" height="138" alt="image" src="https://github.com/user-attachments/assets/3bbcd15b-2dd6-43a7-93fe-da6cad0c7fe9" />
 
+- These changes may cause things such as your current total of jewels, hearts or coins to change, in which case I suggest using Pokemon Shuffle's Save Editor program to restore that information. (This program has it's own bug relating to Shiny Mega Charizard Y and Shiny Mega Mewtwo Y Mega Speedups, so you may need to add the ones that get deleted back into your enhancement inventory as well to restore those.)
 - Save, and exit the hex editor.
 - If your hex editor made a .bak file, that's just a copy of the file before you made the edit. We already made a copy, so you don't need this - delete it.
 - Rename the folder containing your now-modded save to a name that indicates it is modded. For example, "postmod-save". This will make it easier to find it in Checkpoint later.
