@@ -222,7 +222,7 @@ Content changes:
   - M-Camerupt: 34,440
   - M-Beedrill: 24,700
   - M-Houndoom: 29,980
-  - M-Gardevoir: 34,550
+  - M-Gardevoir: 30,550
   - M-Charizard X: 32,340
 - To compensate for Check-In and Competition ranking rewards no longer working, the items are distributed among other stages:
   - Clearing a competitive stage gives 25 banked Hearts, the mega stone (or 1 Level Up, if you already have the stone), and 1 Jewel.
