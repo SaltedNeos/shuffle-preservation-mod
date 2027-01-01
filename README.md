@@ -228,18 +228,19 @@ Content changes:
   - Clearing a competitive stage gives 25 banked Hearts, the mega stone (or 1 Level Up, if you already have the stone), and 1 Jewel.
   - The weekend Victini stage has a chance to drop Raise Max Levels (RMLs). It can drop up to 3 boxes, with each box containing 2 RMLs. The rates for each box are 100%, 50%, and 12.5%.
   - To balance the drops added to Victini, you can no longer spend Jewels for additional plays on it. You only get the one free play per week.
+  - Celebration Pikachus appear every month from the 25-27th. These stages can only be played one time a month, and all have 1 HP with a 100% catch rate. (To as accurately as possible simulate these being gifts.)
+  - These Pikachu drop up to 3 boxes containing two Mega Speedups with the same drop rates as Victini's RMLs.
+  - These Pikachu also give 625 EXP points to any Pokemon brought to the stage to provide the missing EXP from the check-in EXP booster items (divided by 4 for the 4 Pokemon in your team.)
 - Galvantula's stage no longer appears during Survival Mode stages 45-49, as it was frequently a run-killer.
 - The Drop Rate Increase (8 hours) and Drop Rate Increase & No Hearts Needed (45 min) items have been ported over from the Mobile version, and can be bought in the Special Shop for Jewels (1 Jewel for DRI, 2 Jewels for DRI+NHN). DRI+NHN re-uses DRI's description to ensure compatibility with all languages.
 - (Week 2) Meganium and Emboar have switched their Heart costs and drop rates, to make Meganium a less-tedious farm. Specifically, this doubles the play cost to 2 Hearts, but also doubles the drop rate, meaning the amount of plays to max the skill is halved.
 
 Visual and music changes:
 - (Week 7) Salazzle's stage now uses the "expert stage" music instead of the "hard stage" music, to decrease the chance of not realizing it's a timed stage.
+- (Week 18) Dusknoir's stage now uses the "boss 2" music instead of the "rare Pokemon" music both as an Easter egg to it's role in Explorers of Sky, but more importantly, to not be the most distracting song choice in the entire game. 
+- (Week 24) Carnivine's stage now uses the "expert stage" music instead of it's original track to decrease the chances of not realizing it's a timed stage.
 - Vivillon's icon has been swapped to its unused fixed version from the game's files. Previously, it used its old icon from Battle Trozei. This bug (pun not intended) is already fixed on Mobile.
 - Shiny Genesect (EX 51) now uses its unused large moving sprite from the game's files. Additionally, the Pokemon List now lists its form name as "Shiny" (previously, nothing was displayed).
 
 Known bugs:
-- Main stages 1-11 give incorrectly-low coin rewards for their first clears.
-- Special stages act glitchy if accessed before beating main stage 11 (workaround: just beat main stage 11 before touching special stages).
-- The 12 Celebration Pikachu (normally from checking in 10 times per month) are unobtainable by legitimate means. The only way to get them would be by editing your save file.
-- Most Ultra Beasts do not give their first-clear reward of 5 Exp Booster Larges (EBLs). Xurkitree is the only one that works correctly.
-- Guzzlord gives 5 EBLs for every time it is defeated, instead of only the first time. This allows for obtaining 50 EBLs across its 10 plays.
+- Celebration Pikachu should cost 0 hearts, but costs 1 heart as of version 1.3.
